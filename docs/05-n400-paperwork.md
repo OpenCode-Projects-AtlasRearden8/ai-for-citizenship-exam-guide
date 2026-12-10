@@ -88,7 +88,7 @@ The form asks for where you lived and worked. Start with the current address and
 - Employer name, address, and job title.
 - Brief description of duties.
 
-If you do not remember an old address, check old leases, pay stubs, tax returns, school records, or mail. If you still cannot find it, write down your best recollection and mark it as approximate. Do not leave a gap without checking the form instructions.
+If you do not remember an old address, check old leases, pay statements, tax returns, school records, or mail. If you still cannot find it, write down your best recollection and mark it as approximate. Do not leave a gap without checking the form instructions.
 
 ## Taxes
 

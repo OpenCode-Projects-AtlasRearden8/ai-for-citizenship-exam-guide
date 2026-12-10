@@ -150,7 +150,7 @@ Asking for clarification is not a failure. It shows that you are listening and t
 
 ## The full mock interview script
 
-This is a practice script, not an official USCIS transcript. The officer's exact words may differ. Use it with a friend, a family member, or a recording app. Read the officer part slowly. Answer the applicant part out loud. Then switch roles.
+This is a practice script, not an official USCIS transcript. The officer's exact words may differ. Use it with a friend, a family member, or a recording app. Read the officer part slowly. Answer the applicant part out loud. Then switch roles. The name and dates below are fictional examples.
 
 ### Opening
 

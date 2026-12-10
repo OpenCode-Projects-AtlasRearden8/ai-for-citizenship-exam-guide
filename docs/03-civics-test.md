@@ -90,7 +90,7 @@ If you study five days a week, this fits inside the eight-week calendar. If you 
 
 ## Current officials and state answers
 
-Make a worksheet like this. Fill it in with a pen, and write the date you checked. Do not trust a name from a chatbot or a video.
+Make a worksheet like this. Fill it in with a pen, and write the date you checked. Do not trust a name from a chatbot or a video. There is also a printable [current officials worksheet](../site/current-officials.html) you can use.
 
 | Role or item | Official place to check | Name or answer I verified | Date checked |
 | --- | --- | --- | --- |

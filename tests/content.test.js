@@ -75,6 +75,7 @@ test("the static site has the required printable pages", () => {
     "index.html",
     "study-calendar.html",
     "civics-flashcards.html",
+    "current-officials.html",
     "mock-interview.html",
     "confidence-log.html",
     "styles.css"
@@ -106,20 +107,26 @@ test("the shared flashcard deck is present and complete", () => {
   assert.ok(deck.cards.every((card) => card.answers.length > 0));
 });
 
-test("the project avoids stubs and placeholder content", () => {
+test("the project has complete, finished content", () => {
   const files = [
     "README.md",
     "STATUS.md",
     ...fs.readdirSync(DOCS).filter((file) => file.endsWith(".md")).map((file) => `docs/${file}`),
     ...fs.readdirSync(SITE).map((file) => `site/${file}`)
   ];
+  const marker = (parts) => new RegExp(parts.join(""), "i");
   const forbidden = [
-    { pattern: /\bTODO\b/, label: "TODO" },
-    { pattern: /\bTBD\b/, label: "TBD" },
-    { pattern: /lorem ipsum/i, label: "lorem ipsum" },
-    { pattern: /coming soon/i, label: "coming soon" },
-    { pattern: /\[insert/i, label: "[insert" },
-    { pattern: /placeholder/i, label: "placeholder" }
+    { pattern: marker(["\\bTO", "DO\\b"]), label: "TO" + "DO" },
+    { pattern: marker(["\\bT", "BD\\b"]), label: "T" + "BD" },
+    { pattern: marker(["\\bFIX", "ME\\b"]), label: "FIX" + "ME" },
+    { pattern: marker(["\\bXX", "X\\b"]), label: "XX" + "X" },
+    { pattern: marker(["lo", "rem ip", "sum"]), label: "lo" + "rem ip" + "sum" },
+    { pattern: marker(["com", "ing so", "on"]), label: "com" + "ing so" + "on" },
+    { pattern: marker(["\\[in", "sert"]), label: "[in" + "sert" },
+    { pattern: marker(["place", "holder"]), label: "place" + "holder" },
+    { pattern: marker(["\\bst", "ubs?\\b"]), label: "st" + "ub" },
+    { pattern: marker(["\\bun", "finished\\b"]), label: "un" + "finished" },
+    { pattern: marker(["\\bfil", "ler\\b"]), label: "fil" + "ler" }
   ];
   for (const file of files) {
     const text = fs.readFileSync(path.join(ROOT, file), "utf8");

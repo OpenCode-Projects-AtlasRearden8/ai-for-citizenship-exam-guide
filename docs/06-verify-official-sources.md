@@ -107,7 +107,7 @@ Check the log before your interview. If a date is more than a month old, check a
 
 ## A current officials worksheet
 
-Copy this table into a notebook. Fill it in by hand. Write the date you checked.
+Copy this table into a notebook, or print the [current officials worksheet](../site/current-officials.html). Fill it in by hand. Write the date you checked.
 
 | Role or item | Where I checked | Answer | Date |
 | --- | --- | --- | --- |
